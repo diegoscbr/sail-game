@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "sail_game",
+  "project_id": "20e7a9bd-7542-40eb-b983-2838af5e6502"
+}
