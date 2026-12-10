@@ -74,4 +74,6 @@
 export:
     auto: true
 sync:
-    # remote: "git@github.com:diegoscbr/sail-game.git"
+    remote: "git+ssh://git@github.com/diegoscbr/sail-game.git"
+
+# remote: "git@github.com:diegoscbr/sail-game.git"
